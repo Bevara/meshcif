@@ -1,0 +1,51 @@
+{
+    "name": "meshcif",
+    "version": "1.0.0",
+    "description": "CIF reader for 3D models",
+    "filters": [
+        "cifdmx"
+    ],
+    "help": "This filter reads the crystals, molecules and proteins of CIF and passes them on to mesh3d, which draws them as a picture or as an interactive scene.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://bevara.ddns.net/sources/meshcif.accessor",
+    "projects": [
+        "gpac"
+    ],
+    "filter_source": {
+        "cifdmx": "dmx_cif.c"
+    },
+    "extension": {
+        "cif": "img",
+        "mmcif": "img"
+    },
+    "dependencies": {
+        "bevara:mesh3d": "^1.7.0"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "CIF and mmCIF (IUCr, wwPDB)",
+        "checked": "2026-12-26"
+    }
+}
